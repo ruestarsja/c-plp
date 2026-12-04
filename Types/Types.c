@@ -34,8 +34,8 @@ int main(void)
      * https://www.w3schools.com/c/c_data_types_numbers.php
      */
 
-    float my_float = 3.141592e-28;
-    double my_double = 3.141592653589793e54;
+    float my_float = 3.141592;
+    double my_double = 3.141592653589793e-28;
 
     /* BOOLEANS
      * Every bool is really just a 0 or 1 under the hood. Also, you need to
@@ -75,4 +75,24 @@ int main(void)
      * dictionary- or hashmap-style data structure.
      * https://stackoverflow.com/questions/6118539/why-are-there-no-hashtables-in-the-c-standard-library
      */
+
+     /* CUSTOM TYPE NAMES
+      * Types can be given aliases using the `typedef` keyword. This can be
+      * particularly useful for complicated types that might otherwise be
+      * confusing. One thing to note is that, with arrays, the square brackets
+      * still come after the name -- in this case, the new alias name.
+      * https://www.geeksforgeeks.org/c/typedef-in-c/
+      */
+
+    // can be thought of as:
+    // ByteArray = char[]
+    typedef char ByteArray[];
+    // ByteArrayPointer = char*
+    typedef char* ByteArrayPointer;
+
+    // char byte_array[] = ...
+    ByteArray byte_array = {0x1f, 0x22, 0x31, 0x44, 0xe3, 0xff};
+    // char* current = ...
+    ByteArrayPointer current = &(byte_array[2]);
+    
 }
