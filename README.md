@@ -166,7 +166,7 @@ bool my_bool = true;
 
 #### 1.2.6 Arrays
 
-You can make an array of any data type. This is denoted using square brackets, `[]`, after the *name* of the variable. The size of the array must be specified in its declaration, either explicity or implicitly. [10] If the size is explicitly defined, and an initial value is provided which is less than the specified size, the remaining "missing" values will be initialized to 0.
+You can make an array of any data type. This is denoted using square brackets, `[]`, after the *name* of the variable. The size of the array must be specified in its declaration, either explicity or implicitly. [10] If the size is explicitly defined, and an initial value is provided which is less than the specified size, the remaining "missing" values will be initialized to 0. [11]
 
 ```c
 // implicit sizing via instantiation
